@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="app.js" type="module" defer></script>
+
+    <style>
+        /* It is recommended to REMOVE the internal styles here
+           to let styles.css handle the layout entirely */
+    </style>
+</head>
+<body>
+    <div class="calculator">
+        <input type="text" id="display" class="calculator-display" readonly />
+        <div class="button-grid">
+            <button class="btn digit" id="btn-0" data-value="0">0</button>
+            <button class="btn digit" id="btn-1" data-value="1">1</button>
+            <button class="btn digit" id="btn-2" data-value="2">2</button>
+            <button class="btn digit" id="btn-3" data-value="3">3</button>
+            <button class="btn digit" id="btn-4" data-value="4">4</button>
+            <button class="btn digit" id="btn-5" data-value="5">5</button>
+            <button class="btn digit" id="btn-6" data-value="6">6</button>
+            <button class="btn digit" id="btn-7" data-value="7">7</button>
+            <button class="btn digit" id="btn-8" data-value="8">8</button>
+            <button class="btn digit" id="btn-9" data-value="9">9</button>
+            <!-- Operator buttons -->
+            <button class="btn operator" id="btn-add" data-operator="+">+</button>
+            <button class="btn operator" id="btn-subtract" data-operator="-">-</button>
+            <button class="btn operator" id="btn-multiply" data-operator="*">×</button>
+            <button class="btn operator" id="btn-divide" data-operator="/">÷</button>
+            <!-- Clear button -->
+            <button class="btn clear" id="btn-clear">C</button>
+            <!-- Equals button -->
+            <button class="btn equals" id="btn-equals">=</button>
+        </div>
+    </div>
+</body>
+</html>
