@@ -1,0 +1,118 @@
+/*
+  Styles for the Task Management App
+  ---------------------------------------------------
+  Visual design and responsive layout as per specification.
+*/
+
+/* ---------------------------------------------------
+   Layout container
+   --------------------------------------------------- */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 800px;
+  width: 100%;
+  padding: 20px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* ---------------------------------------------------
+   Input field for new tasks
+   --------------------------------------------------- */
+.task-input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  box-sizing: border-box;
+  margin-bottom: 10px;
+}
+
+/* ---------------------------------------------------
+   Add task button
+   --------------------------------------------------- */
+.add-button {
+  background: #28a745; /* green */
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background 0.2s ease-in-out;
+}
+
+.add-button:hover {
+  background: #218838; /* darker green */
+}
+
+/* ---------------------------------------------------
+   Task list container
+   --------------------------------------------------- */
+.task-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+/* ---------------------------------------------------
+   Individual task items
+   --------------------------------------------------- */
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* ---------------------------------------------------
+   Completed task style
+   --------------------------------------------------- */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* ---------------------------------------------------
+   Delete button for a task
+   --------------------------------------------------- */
+.delete-button {
+  background: transparent;
+  color: #dc3545; /* bootstrap danger red */
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.delete-button:hover {
+  opacity: 0.8;
+}
+
+/* ---------------------------------------------------
+   Responsive adjustments for screens smaller than 600px
+   --------------------------------------------------- */
+@media (max-width: 599px) {
+  .app-container {
+    padding: 15px;
+  }
+
+  .task-input {
+    padding: 8px;
+    font-size: 0.9rem;
+  }
+
+  .add-button {
+    padding: 8px 16px;
+    font-size: 0.9rem;
+  }
+
+  .task-item {
+    padding: 8px 0;
+    font-size: 0.9rem;
+  }
+}
